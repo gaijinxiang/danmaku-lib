@@ -1,0 +1,92 @@
+{
+ "name": "dmk 自建弹幕库",
+ "updated": "2026-11-29 08:49:00",
+ "count": 12,
+ "total_bytes": 5920505,
+ "items": [
+  {
+   "file": "bl_40382957221.xml",
+   "type": "bl",
+   "key": "40382957221",
+   "rows": 2,
+   "bytes": 563
+  },
+  {
+   "file": "dm3_youku_caedb751_1.xml",
+   "type": "dm3",
+   "key": "youku_caedb751_1",
+   "rows": 18242,
+   "bytes": 1743077
+  },
+  {
+   "file": "iq_8061b60e_1.xml",
+   "type": "iq",
+   "key": "8061b60e_1",
+   "rows": 6556,
+   "bytes": 409020
+  },
+  {
+   "file": "iq_8061b60e_10.xml",
+   "type": "iq",
+   "key": "8061b60e_10",
+   "rows": 6951,
+   "bytes": 439027
+  },
+  {
+   "file": "iq_8061b60e_2.xml",
+   "type": "iq",
+   "key": "8061b60e_2",
+   "rows": 5636,
+   "bytes": 356485
+  },
+  {
+   "file": "iq_8061b60e_3.xml",
+   "type": "iq",
+   "key": "8061b60e_3",
+   "rows": 6206,
+   "bytes": 392422
+  },
+  {
+   "file": "iq_8061b60e_4.xml",
+   "type": "iq",
+   "key": "8061b60e_4",
+   "rows": 6386,
+   "bytes": 420034
+  },
+  {
+   "file": "iq_8061b60e_5.xml",
+   "type": "iq",
+   "key": "8061b60e_5",
+   "rows": 6462,
+   "bytes": 430786
+  },
+  {
+   "file": "iq_8061b60e_6.xml",
+   "type": "iq",
+   "key": "8061b60e_6",
+   "rows": 6298,
+   "bytes": 405374
+  },
+  {
+   "file": "iq_8061b60e_7.xml",
+   "type": "iq",
+   "key": "8061b60e_7",
+   "rows": 6608,
+   "bytes": 421368
+  },
+  {
+   "file": "iq_8061b60e_8.xml",
+   "type": "iq",
+   "key": "8061b60e_8",
+   "rows": 7075,
+   "bytes": 449693
+  },
+  {
+   "file": "iq_8061b60e_9.xml",
+   "type": "iq",
+   "key": "8061b60e_9",
+   "rows": 7066,
+   "bytes": 452656
+  }
+ ]
+}
