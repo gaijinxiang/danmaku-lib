@@ -272,6 +272,26 @@ def dm3_xml(name, ep, tag=''):
     return to_xml(rows, '%s#%d' % (name, ep)) if rows else ''
 
 
+def _have(key):
+    """已入库的集号集合"""
+    import glob as _g
+    out = set()
+    for f in _g.glob(os.path.join(OUT, key + '_*.xml')):
+        m = re.search(r'_([0-9]+)\.xml$', os.path.basename(f))
+        if m:
+            out.add(int(m.group(1)))
+    return out
+
+
+def _auto_eps(t, key, look=4, cap=300):
+    """auto 模式：已入库最大集 + look 集，再补掉已有缺口"""
+    have = _have(key)
+    top = max(have) if have else 0
+    end = min(top + look, cap)
+    eps = [e for e in range(1, end + 1) if e not in have]
+    return eps
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     tg = os.path.join(OUT, 'targets.json')
@@ -285,7 +305,8 @@ def main():
         if typ == 'iq':
             name = t.get('name') or ''
             key = 'iq_%08x' % (zlib.crc32(name.encode('utf-8')) & 0xffffffff)
-            for ep in (t.get('eps') or [1]):
+            _eps = _auto_eps(t, key) if t.get('auto') else (t.get('eps') or [1])
+            for ep in _eps:
                 path = os.path.join(OUT, '%s_%d.xml' % (key, int(ep)))
                 if ONLY_NEW and os.path.exists(path):
                     continue
@@ -326,7 +347,8 @@ def main():
             name = t.get('title') or t.get('name') or ''
             tag = (t.get('tag') or 'x').lower()
             key = 'dm3_%s_%08x' % (tag, zlib.crc32(name.encode('utf-8')) & 0xffffffff)
-            for ep in (t.get('eps') or [1]):
+            _eps = _auto_eps(t, key) if t.get('auto') else (t.get('eps') or [1])
+            for ep in _eps:
                 path = os.path.join(OUT, '%s_%d.xml' % (key, int(ep)))
                 if ONLY_NEW and os.path.exists(path):
                     continue

@@ -2,26 +2,37 @@
  {
   "type": "dm3",
   "name": "凡人修仙传",
-  "tag": "youku",
-  "eps": [
-   1
-  ]
+  "tag": "x",
+  "auto": true
+ },
+ {
+  "type": "dm3",
+  "name": "诛仙",
+  "tag": "x",
+  "auto": true
+ },
+ {
+  "type": "dm3",
+  "name": "牧神记",
+  "tag": "x",
+  "auto": true
+ },
+ {
+  "type": "dm3",
+  "name": "仙逆",
+  "tag": "x",
+  "auto": true
+ },
+ {
+  "type": "dm3",
+  "name": "神墓",
+  "tag": "x",
+  "auto": true
  },
  {
   "type": "iq",
   "name": "白月梵星",
-  "eps": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10
-  ]
+  "auto": true
  },
  {
   "type": "bl",
